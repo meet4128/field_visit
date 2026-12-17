@@ -1,0 +1,17 @@
+{
+  "assets": [
+    {
+      "encoding": {
+        "file": "/Users/meet6070/Library/Application Support/Claude/scratch-workspaces/46d13fa3-dae7-4303-8020-b56a749a3565/067a8763-d590-436c-b5a6-25f0f03981ae/scratch-2026-12-17-1c5823/field_visits/.dart_tool/hooks_runner/shared/sqlite3/build/download-7bf9c426/libsqlite3.dylib",
+        "id": "package:sqlite3/src/ffi/libsqlite3.g.dart",
+        "link_mode": {
+          "type": "dynamic_loading_bundle"
+        }
+      },
+      "type": "code_assets/code"
+    }
+  ],
+  "assets_for_linking": {},
+  "status": "success",
+  "timestamp": "2026-12-17 21:28:26.000"
+}
