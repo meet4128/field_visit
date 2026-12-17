@@ -63,8 +63,6 @@ send) and `sync/presentation/bloc/sync_bloc.dart` (when to send it).
   in the database and synced on launch.
 - Not checked: Android, and a physical phone.
 
-Built with Claude Code.
-
 ## Limits
 
 - Sync runs only while the app is running, not in the background.
